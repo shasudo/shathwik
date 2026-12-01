@@ -1,22 +1,51 @@
 .img {
   width: 60px;
+  height: auto;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.25));
 }
 
 .container {
   position: fixed;
   cursor: pointer;
   text-align: center;
-}
-.container a {
-  padding: 5px;
+  z-index: 4;
 }
 
-.container:hover a {
-  background-color: rgba(0, 0, 0, 0.377);
-  color: white;
-}
-
-a {
+.link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 10px;
   text-decoration: none;
-  color: black;
+  color: #fff;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.65);
+  transition: background-color 160ms ease;
+}
+
+.link:hover {
+  background-color: rgba(20, 40, 90, 0.45);
+  color: #fff;
+}
+
+.link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+  background-color: rgba(20, 40, 90, 0.45);
+}
+
+.label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui,
+    sans-serif;
 }

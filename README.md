@@ -1,22 +1,23 @@
 # shathwik — Portfolio (shathwik.fyi)
 
-macOS-desktop-style personal portfolio built with React + Vite.
+macOS-desktop-style personal portfolio built with React 19 + Vite 8 + TypeScript.
 
 Live: https://shathwik.fyi (deployed on Oracle `oracle-stock`, served by Caddy from a static `dist/` build).
 
 ## Stack
 
-- React 19 + Vite 6
-- Plain CSS modules per component
-- No backend — all content in `src/config.js`
+- React 19.3 + Vite 8, strict TypeScript (`tsc --noEmit` in `build`)
+- CSS modules per component, macOS-style blur/translucency
+- No backend — all content in [`src/content.ts`](src/content.ts)
 
 ## Develop
 
 ```bash
 npm install
-npm run dev      # http://localhost:8080
+npm run dev        # http://localhost:8080
+npm run typecheck
 npm run lint
-npm run build    # outputs dist/
+npm run build      # typechecks + outputs dist/
 npm run preview
 ```
 

@@ -1,78 +1,102 @@
 .navbar {
-  background-color: white;
-  height: 30px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(1.8) blur(20px);
+  -webkit-backdrop-filter: saturate(1.8) blur(20px);
+  height: 32px;
   width: 100vw;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 20px;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 0 16px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 12px rgba(0, 0, 0, 0.08);
   position: fixed;
   top: 0;
   left: 0;
+  z-index: 50;
 }
 
-.navbar__left {
+.left {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 18px;
   height: 100%;
 }
 
-.navbar__logo {
+.logo {
   display: flex;
   align-items: center;
   height: 100%;
+  border-radius: 6px;
 }
 
-.navbar__logo-img {
-  height: 80%;
+.logoImg {
+  height: 20px;
   width: auto;
   object-fit: contain;
 }
 
-.navbar__link {
-  font-size: 1em;
-  color: rgba(42, 38, 38, 0.8);
+.link {
+  font-size: 0.85rem;
+  color: rgba(30, 30, 32, 0.85);
   font-weight: 500;
+  text-decoration: none;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui,
+    sans-serif;
+}
+
+.link:hover {
+  background: rgba(0, 0, 0, 0.06);
+  color: rgb(0, 102, 204);
   text-decoration: none;
 }
 
-.navbar__link:hover {
-  color: rgb(16, 121, 220);
-  text-decoration: underline;
+.link:focus-visible {
+  outline: 2px solid rgb(0, 102, 204);
+  outline-offset: 2px;
 }
 
-.navbar__right {
+.active {
+  color: #000;
+  font-weight: 700;
+}
+
+.right {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 16px;
   height: 100%;
 }
 
-.navbar__icons {
+.icons {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .icon {
-  height: 30px;
-  width: 30px;
+  height: 28px;
+  width: 28px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.icon__img {
+.iconImg {
   height: 70%;
   width: 100%;
   object-fit: contain;
+  opacity: 0.9;
 }
 
-.datetime__date,
-.datetime__time {
-  font-size: 0.9em;
-  color: rgba(0, 0, 0, 0.8);
+.datetime {
+  font-size: 0.82rem;
+  color: rgba(0, 0, 0, 0.85);
   font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui,
+    sans-serif;
+  white-space: nowrap;
 }

@@ -1,47 +1,56 @@
 .card {
-  width: 400px;
+  width: min(420px, 90vw);
   height: 45vh;
-  background: #f9f9f9;
+  min-height: 280px;
+  background: rgba(249, 249, 249, 0.96);
+  backdrop-filter: blur(12px);
   display: flex;
   flex-direction: column;
   border-radius: 12px;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28), 0 4px 16px rgba(0, 0, 0, 0.16);
   margin-top: 5vh;
   margin-left: 5vw;
   overflow: hidden;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
-  z-index: 2;
+  transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s;
+  z-index: 20;
 }
 
 .topBar {
   display: flex;
   align-items: center;
-  background: #e0e0e0;
-  height: 30px;
-  padding: 0 10px;
+  background: linear-gradient(180deg, #ececec, #dadada);
+  min-height: 38px;
+  padding: 6px 12px;
   position: relative;
   width: 100%;
-  padding-top: 10px;
-  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
 
 .circles {
   display: flex;
   gap: 8px;
+  align-items: center;
 }
 
 .circle {
   width: 12px;
   height: 12px;
   border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.12);
   box-shadow: 0 0 1px rgba(0, 0, 0, 0.2);
+  padding: 0;
 }
 
 .red {
   background-color: #ff5f57;
   cursor: pointer;
+}
+
+.red:hover {
+  filter: brightness(0.92);
 }
 
 .yellow {
@@ -52,32 +61,44 @@
   background-color: #28c840;
 }
 
-.browser {
+.title {
   flex-grow: 1;
   text-align: center;
-  font-size: 14px;
-  font-weight: 500;
-  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+  color: #3a3a3c;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui,
+    sans-serif;
+}
+
+.title p {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .textArea {
   flex: 1;
-  padding: 16px;
-  font-size: 1.5rem;
+  padding: 18px;
+  font-size: 1.05rem;
+  line-height: 1.6;
   background: transparent;
-  color: #333;
+  color: #1d1d1f;
   overflow-y: auto;
   word-wrap: break-word;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui,
+    sans-serif;
 }
 
 .hidden {
   opacity: 0;
-  transform: scale(0.9);
+  transform: scale(0.94) translateY(8px);
   visibility: hidden;
 }
 
 .visible {
   opacity: 1;
-  transform: scale(1);
+  transform: scale(1) translateY(0);
   visibility: visible;
 }
