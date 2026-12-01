@@ -8,7 +8,7 @@ Live: https://shathwik.fyi (deployed on Oracle `oracle-stock`, served by Caddy f
 
 - React 19 + Vite 6
 - Plain CSS modules per component
-- No backend — all content in [`src/config.js`](/Users/shathwik/Downloads/Shathwik-main/src/config.js)
+- No backend — all content in `src/config.js`
 
 ## Develop
 
@@ -20,7 +20,7 @@ npm run build    # outputs dist/
 npm run preview
 ```
 
-Requires a minimum viewport of 1280×600 (see `#error` in [`index.html`](/Users/shathwik/Downloads/Shathwik-main/index.html)).
+Requires a minimum viewport of 1280×600 (see `#error` in `index.html`).
 
 ## Deploy (oracle-stock)
 
