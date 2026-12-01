@@ -1,0 +1,73 @@
+.img {
+  width: 48px;
+}
+
+div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dock {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(63, 67, 78, 0.473);
+  margin-bottom: 20px;
+  padding: 0 4px;
+  border-radius: 20px;
+  display: flex;
+  backdrop-filter: blur(10px);
+}
+
+.dock_img {
+  padding: 5px;
+  cursor: pointer;
+  width: 56px;
+  width: 56px;
+  transition: transform 200ms ease;
+}
+
+.dock_img:hover {
+  transform: translateY(-15px) scale(1.2);
+}
+
+.dock_item {
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.dock_dot {
+  width: 6px;
+  height: 6px;
+  background-color: black;
+  border-radius: 100%;
+  margin-top: -5px;
+  margin-bottom: 3px;
+  transform: scale(0.6);
+}
+
+.divider {
+  width: 0.5px;
+  height: 48px;
+  background: black;
+  margin: 0 12px;
+  border-radius: 0.5px;
+  align-self: center;
+}
+
+.spotify_player {
+  position: fixed;
+  bottom: 20vh;
+  right: 10vw;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transform: scale(1);
+  z-index: 1;
+}
+
+.spotify_player.hidden {
+  opacity: 0;
+  transform: scale(0.5);
+}

@@ -1,0 +1,21 @@
+.img {
+  width: 60px;
+}
+
+.container {
+  position: fixed;
+  cursor: pointer;
+  text-align: center;
+  padding: 3px;
+  border-radius: 1px;
+}
+
+.container:hover {
+  background-color: rgba(0, 0, 0, 0.377);
+  color: white;
+}
+
+.clickable {
+  display: flex;
+  flex-direction: column;
+}

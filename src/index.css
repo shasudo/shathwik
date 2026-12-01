@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("./assets/bg.avif");
+  position: absolute;
+}
+
+#error {
+  display: none;
+  font-size: 1.5rem;
+  width: 100vw;
+  position: absolute;
+  top: 50vh;
+  left: 50vw;
+  transform-origin: center;
+  transform: translate(-50%, -50%);
+  padding: 10px;
+  text-align: center;
+  font-family: monospace;
+}
+
+@media (max-width: 1279px) or (max-height: 599px) {
+  #root {
+    display: none;
+  }
+  #error {
+    display: flex;
+  }
+}
