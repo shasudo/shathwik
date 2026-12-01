@@ -149,6 +149,12 @@
   justify-content: center;
   overflow: hidden;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 120ms ease;
+}
+
+.app:active .iconWrap {
+  transform: scale(0.86);
+  filter: brightness(0.85);
 }
 
 .icon {

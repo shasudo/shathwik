@@ -12,13 +12,13 @@ body {
 body {
   min-height: 100vh;
   min-height: 100dvh;
-  background-color: #0b0f1a;
-  background-image: url("./assets/bg.avif");
+  background-color: #dfe4f2;
+  background-image: url("./assets/wallpaper.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  color: #fff;
+  color: #1d1d1f;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui,
     sans-serif;
   overflow-x: hidden;
@@ -30,10 +30,10 @@ body::before {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(10, 18, 40, 0.25) 0%,
-    rgba(10, 18, 40, 0) 30%,
-    rgba(10, 18, 40, 0) 65%,
-    rgba(5, 8, 18, 0.4) 100%
+    rgba(255, 255, 255, 0.18) 0%,
+    rgba(255, 255, 255, 0) 30%,
+    rgba(20, 30, 80, 0) 65%,
+    rgba(20, 30, 80, 0.12) 100%
   );
   pointer-events: none;
   z-index: 0;
