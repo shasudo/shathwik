@@ -45,31 +45,7 @@ body::before {
 }
 
 #error {
-  display: none;
-  font-size: 1.2rem;
-  line-height: 1.5;
-  width: min(92vw, 560px);
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  padding: 24px 28px;
-  text-align: center;
-  font-family: ui-monospace, "SF Mono", Menlo, monospace;
-  background: rgba(255, 255, 255, 0.92);
-  color: #1d1d1f;
-  border-radius: 14px;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
-  z-index: 100;
-}
-
-@media (max-width: 1279px) or (max-height: 599px) {
-  #root {
-    display: none;
-  }
-  #error {
-    display: block;
-  }
+  display: none !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

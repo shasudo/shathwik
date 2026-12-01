@@ -1,4 +1,6 @@
 import { memo } from "react";
+import { useIsMobile } from "./hooks/useIsMobile";
+import Mobile from "./components/Mobile/Mobile";
 import Dock from "./components/Dock/Dock";
 import StickyNote from "./components/StickyNote/StickyNote";
 import Typewriter from "./components/TypeWriter/Typewriter";
@@ -9,6 +11,12 @@ import { DESKTOP_FILES, HERO_LINES, INTERESTS_NOTE, PROJECT_FOLDERS, SKILLS_NOTE
 import styles from "./App.module.css";
 
 function App() {
+  const isMobile = useIsMobile();
+
+  if (isMobile) {
+    return <Mobile />;
+  }
+
   return (
     <div className={styles.desktop}>
       <Navbar />
